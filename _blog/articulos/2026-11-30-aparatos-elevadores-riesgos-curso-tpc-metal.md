@@ -39,4 +39,4 @@ Si tu trabajo consiste en manejar el equipo que eleva o desplaza cargas, esta es
 
 ## Cómo se cursa en Móstoles
 
-La parte específica de operadores de aparatos elevadores dura 6 horas. Si es la primera vez, lo habitual es el [curso de 20 horas](/#curso-20h), con la parte común y la específica; si ya tienes la parte común, te basta la específica. Consulta la [especialidad](/#especialidad-3) y el [calendario de cursos](/#calendario), o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8 horas a 17 horas y los viernes de 8 horas a 15 horas, para reservar plaza.
+La parte específica de operadores de aparatos elevadores dura 6 horas. Si es la primera vez, lo habitual es el [curso de 20 horas](/#curso-20h), con la parte común y la específica; si ya tienes la parte común, te basta la específica. Consulta la [especialidad](/#especialidad-3) y el [calendario de cursos](/#calendario), o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, para reservar plaza.
