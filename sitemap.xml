@@ -38,9 +38,27 @@
   </url>
   <url>
     <loc>https://www.tpcmetal.es/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/reciclaje-no-actualiza-dos-especialidades-metal/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/nivel-basico-60-horas-recurso-preventivo-metal/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/derechos-deberes-prevencion-ley-no-tarjeta-metal/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.tpcmetal.es/blog/aparatos-elevadores-riesgos-curso-tpc-metal/</loc>
