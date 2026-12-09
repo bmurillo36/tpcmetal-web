@@ -17,7 +17,7 @@ Pensemos en un cerrajero que trabajó varios años en el metal, dejó el sector 
 
 ## El primer paso real es el contrato
 
-En cuanto consiga un nuevo contrato en una empresa del convenio y esté de alta, podrá presentar la renovación. Como muchas obras piden la tarjeta en vigor en el control de acceso, conviene avisar a la empresa desde el principio de que la está renovando, para que lo tenga en cuenta al asignarle obra.
+En cuanto consiga un nuevo contrato en una empresa del convenio y esté de alta, podrá presentar la renovación. Mientras se tramita la renovación, su formación sigue acreditada con el título del curso, que la empresa puede comprobar en la Fundación Laboral de la Construcción, así que puede entrar a trabajar. Aun así, conviene avisar a la empresa desde el principio de que la está renovando.
 
 ## Qué documentación hay que llevar
 
