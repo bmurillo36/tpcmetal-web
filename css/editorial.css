@@ -348,7 +348,7 @@ h2.display,h2.h2{ margin-bottom:var(--space-m); }
   font-size:1.42rem; font-weight:700; letter-spacing:-.02em; line-height:1;
 }
 .logo__mark{
-  font-size:.62rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.72rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
   color:var(--ember); border:1px solid var(--ember); padding:3px 6px; border-radius:2px;
 }
 .nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,30px); }
@@ -374,7 +374,7 @@ h2.display,h2.h2{ margin-bottom:var(--space-m); }
   display:flex; flex-wrap:wrap; align-items:center; gap:clamp(10px,2vw,26px);
   font-size:.8rem; letter-spacing:.05em;
 }
-.callbar__label{ color:#9AA2AA; text-transform:uppercase; letter-spacing:.18em; font-size:.68rem; font-weight:600; }
+.callbar__label{ color:#9AA2AA; text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:600; }
 .callbar a{ color:var(--paper); text-decoration:none; font-weight:620; letter-spacing:.03em; white-space:nowrap; }
 .callbar a:hover{ color:#FFB38A; }
 .callbar a::before{ content:"\203A\00a0"; color:var(--ember); }
@@ -425,11 +425,12 @@ h2.display,h2.h2{ margin-bottom:var(--space-m); }
 }
 .cover__meta div{ min-width:118px; }
 .cover__meta dt{
-  font-size:.66rem; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.72rem; letter-spacing:.2em; text-transform:uppercase;
   color:#7E93AB; font-weight:600; margin-bottom:6px;
 }
 .cover__meta dd{
-  margin:0; font-family:var(--font-display); font-size:1.55rem; font-weight:600; line-height:1.1;
+  /* diseño 14/12: cifras en la sans; en Bodoni el «4» se leía «/1» y el «+» se perdía */
+  margin:0; font-family:var(--font-text); font-size:1.55rem; font-weight:600; line-height:1.1;
 }
 
 /* --- 7. BOTONES ---------------------------------------------------------- */
@@ -530,14 +531,14 @@ figure{ margin:0; }
   .index-item{ grid-template-columns:1fr; gap:6px; }
 }
 .index-item__no{
-  font-family:var(--font-display); font-size:1.05rem; font-weight:600;
+  font-family:var(--font-text); font-size:1.05rem; font-weight:600;
   color:var(--ember); letter-spacing:.02em;
 }
 .index-item__title{ font-family:var(--font-display); font-size:clamp(1.25rem,2.2vw,1.85rem); font-weight:600; line-height:1.15; }
 .index-item__desc{ font-size:var(--t-small); color:var(--ink-soft); margin:.45em 0 0; max-width:52ch; }
 .index-item__meta{
   font-size:var(--t-caption); letter-spacing:.16em; text-transform:uppercase;
-  color:var(--steel); text-align:right; white-space:nowrap;
+  color:var(--steel); text-align:right; white-space:normal; overflow-wrap:anywhere;
 }
 @media (max-width:760px){ .index-item__meta{ text-align:left; } }
 
@@ -676,7 +677,7 @@ figure{ margin:0; }
 }
 @media (max-width:560px){ .footer__col{ grid-column:1 / -1; } }
 .footer__eyebrow{
-  font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:#77818B;
+  font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; color:#77818B;
   font-weight:600; margin:0 0 var(--space-s);
 }
 .footer ul{ list-style:none; margin:0; padding:0; font-size:var(--t-small); }
@@ -815,7 +816,7 @@ figure{ margin:0; }
   body{ line-height:1.72; }
 
   .cover-title{ line-height:.96; letter-spacing:-.018em; }
-  .cover__kicker{ gap:.55em; font-size:.66rem; letter-spacing:.18em; }
+  .cover__kicker{ gap:.55em; font-size:.72rem; letter-spacing:.18em; }
   .cover__meta dd{ font-size:1.3rem; }
 
   .dropcap::first-letter{ font-size:3.4em; padding-right:.1em; }
@@ -1002,7 +1003,7 @@ figure{ margin:0; }
 .section--dark .field textarea,
 .section--dark .field select{ color:var(--paper); border-bottom-color:rgba(255,255,255,.32); }
 .section--dark .field input::placeholder,
-.section--dark .field textarea::placeholder{ color:#6E7F91; }
+.section--dark .field textarea::placeholder{ color:#94A3B4; }
 .section--dark .field select option{ color:#0E1114; }
 .section--dark .consent{ color:#C3CCD6; }
 .section--dark .consent a{ color:var(--paper); }
@@ -1049,6 +1050,14 @@ figure{ margin:0; }
   display:none;
 }
 .ck-banner.visible{ display:block; animation:ck-aparecer .3s ease both; }
+/* diseño 14/12: en escritorio, tarjeta en la esquina derecha para no tapar los botones del hero */
+@media (min-width:901px) and (min-height:561px){
+  .ck-banner{ left:auto; right:20px; bottom:20px; max-width:460px; padding:18px 22px; border:1px solid rgba(14,17,20,.12); border-top:3px solid var(--ember); border-radius:4px; }
+  .ck-banner__inner{ gap:14px; }
+  .ck-banner__texto{ flex:1 1 100%; }
+  .ck-banner__texto p{ font-size:.8rem; line-height:1.5; }
+  .ck-btn{ padding:11px 18px; }
+}
 /* En estrecho manda el reparto en dos (texto que se desplaza + botones fijos) */
 @media (max-width:900px), (max-height:560px){ .ck-banner.visible{ display:flex; } }
 /* Solo se desvanece, sin desplazarlo.
@@ -1171,7 +1180,7 @@ figure{ margin:0; }
 /* --- 18. DURACIONES DE LA PORTADA ---------------------------------------- */
 .duraciones{ margin-top:clamp(20px,2.4vw,30px); }
 .duraciones__titulo{
-  font-size:.66rem; letter-spacing:.2em; text-transform:uppercase;
+  font-size:.72rem; letter-spacing:.2em; text-transform:uppercase;
   color:rgba(255,255,255,.62); margin:0 0 10px;
 }
 .duraciones__lista{ list-style:none; margin:0; padding:0; display:grid; gap:7px; }
@@ -1180,7 +1189,7 @@ figure{ margin:0; }
   font-size:.87rem; line-height:1.45; color:rgba(255,255,255,.86);
 }
 .duraciones__h{
-  flex:0 0 46px; font-family:var(--font-display); font-size:1.05rem;
+  flex:0 0 46px; font-family:var(--font-text); font-size:1.05rem;
   font-weight:600; color:var(--paper); font-variant-numeric:tabular-nums;
 }
 .duraciones__q{ flex:1 1 auto; }
@@ -1189,7 +1198,7 @@ figure{ margin:0; }
   display:inline-flex; align-items:center; gap:5px; vertical-align:middle;
   margin-left:10px; padding:3px 9px; border-radius:999px; white-space:nowrap;
   background:var(--ember); color:#fff;
-  font-size:.62rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+  font-size:.72rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
 }
 .duraciones__sello svg{ flex:0 0 auto; }
 @media (max-width:640px){
