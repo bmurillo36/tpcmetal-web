@@ -29,7 +29,9 @@ Lo que cambia no es la exigencia de asistencia física al aula, que se aplica a 
 
 ## Dos ejemplos para no equivocarse
 
-Pensemos en alguien que hace unos años hizo el curso completo de veinte horas en soldadura y ahora, en una empresa nueva, le piden también la especialidad de electricidad. La parte común ya la tiene de su primer curso, así que lo razonable es que le baste con el de seis horas de electricidad. Conviene confirmarlo con su historial de cursos antes de reservar.
+Pensemos en alguien que hace unos años hizo el curso completo de veinte horas en soldadura y ahora, en una empresa nueva, le piden también la especialidad de fontanería. La parte común ya la tiene de su primer curso, así que lo razonable es que le baste con el de seis horas de fontanería. Conviene confirmarlo con su historial de cursos antes de reservar.
+
+La excepción es la electricidad. El convenio del metal no permite añadirla con seis horas aunque tengas las veinte de otro oficio: hay que hacer el curso completo, salvo que ya tengas el Nivel Básico del metal en la construcción.
 
 Ahora pensemos en el caso contrario: alguien que lleva años en el metal pero nunca hizo ningún curso con diploma, solo charlas sueltas de la empresa. Para esa persona, aunque tenga experiencia de sobra en el oficio, lo que corresponde es el curso completo de veinte horas, porque la parte común todavía no la tiene hecha.
 

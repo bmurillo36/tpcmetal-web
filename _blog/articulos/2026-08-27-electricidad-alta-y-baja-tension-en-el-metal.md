@@ -37,6 +37,6 @@ Hay un fondo común que conviene tener claro desde el principio: la importancia 
 
 Al final de las seis horas, el título de la especialidad de electricidad, que es el documento que se presenta en la obra y el que después permite tramitar la Tarjeta Profesional de la Construcción en la Fundación Laboral, si la empresa lo exige.
 
-Si ya hizo en su día la parte común de catorce horas y solo necesita este bloque de su oficio, la parte específica de seis horas le basta. Si nunca ha hecho formación de prevención en el sector, necesita el [curso completo de veinte horas](/#curso-20h), que incluye la parte común y esta especialidad.
+Ojo, porque la electricidad del metal tiene una regla propia: haber hecho las veinte horas de otro oficio no basta para añadirla con seis horas más. El convenio del metal deja fuera de ese atajo a los electricistas. Las seis horas solo le sirven si ya tiene el Nivel Básico de prevención del metal en la construcción. En los demás casos necesita el [curso completo de veinte horas](/#curso-20h), que incluye la parte común y esta especialidad.
 
 Consulte el [calendario de cursos](/#calendario) o llame al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00. La parte específica cuesta 70 € y el curso completo, 120 €.
