@@ -38,9 +38,27 @@
   </url>
   <url>
     <loc>https://www.tpcmetal.es/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/tpm-tpcm-tarjeta-tcp-nombres-metal/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/fundacion-del-metal-y-fundacion-laboral-quien-hace-que/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.tpcmetal.es/blog/en-el-paro-curso-y-tarjeta-tpc-metal/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority><image:image><image:loc>https://www.tpcmetal.es/img/tarjeta-tpc-metal-portada-editorial.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.tpcmetal.es/blog/reciclaje-no-actualiza-dos-especialidades-metal/</loc>
