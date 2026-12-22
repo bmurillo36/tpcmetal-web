@@ -44,7 +44,7 @@ def leer(fuente):
         if len(r) < 4 or not r[0].strip():
             continue
         curso = re.sub(r"\s+", " ", r[0]).strip()
-        horario = r[1].strip()
+        horario = re.sub(r"\b(\d{1,2}):01(?![\d:])", r"\1:00", r[1].strip())  # «14:01» es un arrastre de la hoja: se pinta en punto (Pedro 22/12/2026)
         try:
             ap = datetime.strptime(r[2].strip(), "%Y-%m-%d").date()
             ci = datetime.strptime(r[3].strip(), "%Y-%m-%d").date()
