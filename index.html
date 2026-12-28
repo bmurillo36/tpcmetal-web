@@ -187,6 +187,7 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
           "@type": "Course", "name": "Reciclaje Metal — 4 horas",
           "description": "Curso de reciclaje del sector del metal de 4 horas para la renovación de la formación en prevención de riesgos laborales exigida por el Acuerdo Estatal del Sector del Metal.",
           "url": "https://www.tpcmetal.es/#curso-reciclaje-4h",
+          "offers": { "@type": "Offer", "category": "Paid", "price": "70", "priceCurrency": "EUR", "url": "https://www.tpcmetal.es/#precios" },
           "inLanguage": "es-ES",
           "provider": { "@id": "https://www.tpcmetal.es/#organization" },
           "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Onsite",
@@ -197,6 +198,7 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
           "@type": "Course", "name": "TPC 6 horas — parte específica por oficio",
           "description": "Parte específica de 6 horas por oficio: metal, albañilería, encofrados, pladur, ferralla, impermeabilizaciones, fontanería, climatización, electricidad y pintura.",
           "url": "https://www.tpcmetal.es/#curso-6h",
+          "offers": { "@type": "Offer", "category": "Paid", "price": "70", "priceCurrency": "EUR", "url": "https://www.tpcmetal.es/#precios" },
           "inLanguage": "es-ES",
           "provider": { "@id": "https://www.tpcmetal.es/#organization" },
           "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Onsite", "courseWorkload": "PT6H" } } },
@@ -204,6 +206,7 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
           "@type": "Course", "name": "TPC 20 horas — parte común y parte específica",
           "description": "Curso TPC de 20 horas dividido en parte común y parte específica del oficio, requisito habitual para la Tarjeta Profesional de la Construcción.",
           "url": "https://www.tpcmetal.es/#curso-20h",
+          "offers": { "@type": "Offer", "category": "Paid", "price": "120", "priceCurrency": "EUR", "url": "https://www.tpcmetal.es/#precios" },
           "inLanguage": "es-ES",
           "provider": { "@id": "https://www.tpcmetal.es/#organization" },
           "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Onsite", "courseWorkload": "PT20H" } } },
@@ -211,6 +214,7 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
           "@type": "Course", "name": "TPC 60 horas — Nivel Básico de PRL",
           "description": "Curso de 60 horas correspondiente al Nivel Básico en prevención de riesgos laborales para el sector de la construcción y el metal.",
           "url": "https://www.tpcmetal.es/#curso-60h",
+          "offers": { "@type": "Offer", "category": "Paid", "price": "180", "priceCurrency": "EUR", "url": "https://www.tpcmetal.es/#precios" },
           "inLanguage": "es-ES",
           "provider": { "@id": "https://www.tpcmetal.es/#organization" },
           "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Blended", "courseWorkload": "PT60H" } } },
@@ -218,6 +222,7 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
           "@type": "Course", "name": "TPC Directivos — 10 horas",
           "description": "Curso TPC para directivos de empresa, de 10 horas, disponible en modalidad on-line.",
           "url": "https://www.tpcmetal.es/#curso-directivos",
+          "offers": { "@type": "Offer", "category": "Paid", "price": "90", "priceCurrency": "EUR", "url": "https://www.tpcmetal.es/#precios" },
           "inLanguage": "es-ES",
           "provider": { "@id": "https://www.tpcmetal.es/#organization" },
           "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "PT10H" } } }
@@ -419,6 +424,71 @@ gtag('consent','default',{'analytics_storage':'denied','functionality_storage':'
         <a class="btn" href="#reserva">Solicitar información</a>
         <a class="btn btn--ghost" href="tel:+34630292516">630 29 25 16</a>
         <a class="btn btn--ghost" href="tel:+34916170423">91 617 04 23</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRECIOS =====================
+     28/12/2026 (Pedro): precios en portada. Mismos importes que el blog
+     (/blog/que-curso-tpc-del-metal-necesito/) y que las "offers" del JSON-LD
+     de #cursos: si cambia un precio, cambiarlo en los tres sitios. -->
+<section class="section section--warm" id="precios" aria-labelledby="precios-titulo">
+  <div class="grid">
+    <div class="col-full">
+      <p class="eyebrow">Precios</p>
+      <h2 class="h2" id="precios-titulo" style="margin-bottom:.6rem">Lo que cuesta cada curso</h2>
+      <p class="lead" style="margin-bottom:2.4rem">Precio final, exento de IVA. El mismo precio para todas las especialidades.</p>
+    </div>
+    <div class="col-full">
+      <ul class="precios">
+        <li class="precio precio--destacado">
+          <span class="precio__sello">El más solicitado</span>
+          <h3 class="precio__nombre">TPC 20 h</h3>
+          <p class="precio__meta">14 h parte común + 6 h específica · Presencial</p>
+          <p class="precio__importe">120<span> €</span></p>
+          <p class="precio__desc">Para pedir la tarjeta por primera vez. Incluye el título del curso.</p>
+          <a class="precio__mas" href="/blog/curso-tpc-20-horas-metal-por-dentro/">Qué incluye</a>
+          <a class="btn btn--ember precio__cta" href="https://wa.me/34630292516?text=Hola,%20quiero%20reservar%20el%20curso%20TPC%20de%2020%20horas" aria-label="Reservar plaza por WhatsApp">Reservar plaza</a>
+        </li>
+        <li class="precio">
+          <h3 class="precio__nombre">Nivel Básico 60 h</h3>
+          <p class="precio__meta">20 h presenciales + 40 h on-line</p>
+          <p class="precio__importe">180<span> €</span></p>
+          <p class="precio__desc">Nivel Básico en prevención de riesgos laborales para construcción y metal.</p>
+          <a class="precio__mas" href="/blog/nivel-basico-60-horas-construccion-metal/">Qué incluye</a>
+          <a class="btn btn--ghost precio__cta" href="https://wa.me/34630292516?text=Hola,%20quiero%20informaci%C3%B3n%20del%20Nivel%20B%C3%A1sico%20de%2060%20horas" aria-label="Reservar plaza por WhatsApp">Reservar plaza</a>
+        </li>
+        <li class="precio">
+          <h3 class="precio__nombre">Directivos 10 h</h3>
+          <p class="precio__meta">On-line</p>
+          <p class="precio__importe">90<span> €</span></p>
+          <p class="precio__desc">Para responsables y directivos de empresa.</p>
+          <a class="precio__mas" href="/blog/curso-tpc-directivos-online-metal/">Qué incluye</a>
+          <a class="btn btn--ghost precio__cta" href="https://wa.me/34630292516?text=Hola,%20quiero%20informaci%C3%B3n%20del%20curso%20de%20Directivos%20de%2010%20horas" aria-label="Reservar plaza por WhatsApp">Reservar plaza</a>
+        </li>
+        <li class="precio">
+          <h3 class="precio__nombre">Específico 6 h</h3>
+          <p class="precio__meta">Parte específica de un oficio · Presencial</p>
+          <p class="precio__importe">70<span> €</span></p>
+          <p class="precio__desc">Si ya tienes la parte común y necesitas otra especialidad.</p>
+          <a class="precio__mas" href="/blog/curso-20-horas-y-6-horas-no-es-lo-mismo/">Qué incluye</a>
+          <a class="btn btn--ghost precio__cta" href="https://wa.me/34630292516?text=Hola,%20quiero%20reservar%20un%20curso%20espec%C3%ADfico%20de%206%20horas" aria-label="Reservar plaza por WhatsApp">Reservar plaza</a>
+        </li>
+        <li class="precio">
+          <h3 class="precio__nombre">Reciclaje 4 h</h3>
+          <p class="precio__meta">Metal · Presencial</p>
+          <p class="precio__importe">70<span> €</span></p>
+          <p class="precio__desc">Se imparte dentro del específico de 6 horas de tu especialidad y queda convalidado.</p>
+          <a class="precio__mas" href="/blog/reciclaje-4-horas-metal-como-se-hace/">Qué incluye</a>
+          <a class="btn btn--ghost precio__cta" href="https://wa.me/34630292516?text=Hola,%20quiero%20reservar%20el%20reciclaje%20de%204%20horas%20del%20metal" aria-label="Reservar plaza por WhatsApp">Reservar plaza</a>
+        </li>
+      </ul>
+      <p class="precios__pie">«Reservar plaza» abre WhatsApp con el 630 292 516. Duplicado del título: 10 €. Qué entra en cada precio y qué se paga aparte: <a href="/blog/cuanto-cuesta-curso-20-horas-6-horas-reciclaje-metal/">cuánto cuesta el curso de 20 horas, el de 6 y el reciclaje</a>.</p>
+      <div class="btn-row">
+        <a class="btn" href="tel:+34916170423">Llamar al 916 170 423</a>
+        <a class="btn btn--ghost" href="tel:+34630292516">630 292 516</a>
+        <a class="btn btn--ghost" href="#calendario">Ver fechas</a>
       </div>
     </div>
   </div>

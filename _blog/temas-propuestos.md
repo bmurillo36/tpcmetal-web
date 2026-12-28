@@ -10,11 +10,10 @@ Lista viva. La lee la rutina del lunes ANTES de elegir temas. Cuando un tema se 
 ## Temas aprobados (Pedro, 14/12/2026)
 
 Ninguno pendiente. Los temas 1 (TPM/TPCM/TCP), 2 (estoy en el paro) y 4 (Fundación del Metal y Fundación Laboral) se
-publicaron el 21/12/2026. El 3 (precios de 20 h, 6 h y reciclaje) se descartó el 28/12/2026: ya está cubierto por
-`articulos/2026-09-07-que-curso-tpc-del-metal-necesito.md` (precios de un vistazo y qué curso según tu caso),
-`2026-10-19-veinticinco-euros-tasa-tarjeta-tpc-metal.md` (25 € solo autónomos y colegiados) y
-`2026-08-26-reciclaje-4-horas-metal-como-se-hace.md` (por qué el reciclaje cuesta lo mismo que el de 6 h: se imparte
-dentro del específico de 6 h). No volver a proponerlo.
+publicaron el 21/12/2026. El 3 (precios de 20 h, 6 h y reciclaje) se publicó el 28/12/2026 corregido por orden de Pedro
+(`articulos/2026-12-28-cuanto-cuesta-curso-20-horas-6-horas-reciclaje-metal.md`, enfoque precio y qué incluye cada uno,
+enlazando a `que-curso-tpc-del-metal-necesito`, `veinticinco-euros-tasa-tarjeta-tpc-metal` y
+`reciclaje-4-horas-metal-como-se-hace`). No volver a proponer temas de precios.
 
 ## En espera (no escribir)
 

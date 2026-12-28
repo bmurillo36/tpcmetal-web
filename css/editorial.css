@@ -1215,3 +1215,26 @@ figure{ margin:0; }
 @media (max-width:600px){ .cards--especialidades{ grid-template-columns:1fr; } }
 /* Blog */
 .articulo{max-width:var(--measure)}.articulo h2{margin:2.2rem 0 .8rem;font-family:var(--font-display);font-size:1.7rem;line-height:1.15}.articulo h3{margin:1.8rem 0 .6rem;font-size:1.15rem}.articulo p{margin:0 0 1.1rem}.articulo ul,.articulo ol{margin:0 0 1.1rem;padding-left:1.4rem}.articulo li{margin-bottom:.4rem}.articulo blockquote{margin:1.4rem 0;padding:.9rem 1.2rem;border-left:3px solid var(--ember);background:var(--paper-warm)}.articulo blockquote p{margin:0;font-size:.95rem}.entrada-meta{font-size:.9rem;color:var(--ink-soft);margin-top:1rem}.entrada-cat{font-weight:600;color:var(--ember);text-transform:uppercase;letter-spacing:.06em;font-size:.75rem}.entrada-blog h2,.entrada-blog h3{margin:.4rem 0 .5rem;font-family:var(--font-display);font-size:1.35rem;line-height:1.2}.entrada-blog h2 a,.entrada-blog h3 a{color:inherit;text-decoration:none}.entrada-blog h2 a:hover,.entrada-blog h3 a:hover{color:var(--ember)}.entrada-blog .mas{font-weight:600;color:var(--ember);text-decoration:none}.entrada-blog .mas:hover{text-decoration:underline}
+
+/* --- PRECIOS (portada, 28/12/2026) -------------------------------------- */
+.precios{ list-style:none; margin:0; padding:0; display:grid; gap:18px;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); }
+.precio{ position:relative; display:flex; flex-direction:column; background:var(--paper);
+  border:1px solid var(--rule); border-top:3px solid var(--ink); padding:28px 20px 22px; }
+.precio__sello{ position:absolute; top:-13px; left:20px; background:var(--ember); color:#fff;
+  font-size:var(--t-caption); font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:4px 10px; }
+.precio__nombre{ font-family:var(--font-display); font-size:clamp(1.15rem,1.45vw,1.35rem); font-weight:600; line-height:1.15; margin:0 0 .35em; }
+.precio__meta{ font-size:var(--t-caption); color:var(--steel); margin:0 0 1.1rem; }
+.precio__importe{ font-family:var(--font-display); font-size:clamp(2.8rem,4vw,3.6rem); font-weight:700;
+  line-height:1; letter-spacing:-.02em; margin:0 0 1rem; }
+.precio__importe span{ font-size:.5em; font-weight:600; }
+.precio__desc{ font-size:var(--t-small); color:var(--ink-soft); margin:0 0 1rem; flex:1; }
+.precio__mas{ font-size:var(--t-small); font-weight:600; color:var(--ember); margin-bottom:1rem; }
+.precio__mas::after{ content:" →"; }
+.precio__cta{ justify-content:center; text-align:center; width:100%; padding:13px 12px; font-size:.78rem; letter-spacing:.06em; }
+.precio--destacado{ background:var(--navy); color:var(--paper); border-color:var(--navy); border-top-color:var(--ember); }
+.precio--destacado .precio__meta{ color:#A9B7C5; }
+.precio--destacado .precio__desc{ color:#D5DCE3; }
+.precio--destacado .precio__mas{ color:#FF9A63; }
+.precios__pie{ font-size:var(--t-small); color:var(--ink-soft); margin:1.6rem 0 0; }
+.precios__pie a{ color:var(--ink); }
