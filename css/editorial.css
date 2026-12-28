@@ -1221,7 +1221,7 @@ figure{ margin:0; }
   grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); }
 .precio{ position:relative; display:flex; flex-direction:column; background:var(--paper);
   border:1px solid var(--rule); border-top:3px solid var(--ink); padding:28px 20px 22px; }
-.precio__sello{ position:absolute; top:-13px; left:20px; background:var(--ember); color:#fff;
+.precio__sello{ position:absolute; top:auto; bottom:calc(100% - 13px); left:20px; right:20px; width:max-content; max-width:calc(100% - 40px); line-height:1.25; background:var(--ember); color:#fff;
   font-size:var(--t-caption); font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:4px 10px; }
 .precio__nombre{ font-family:var(--font-display); font-size:clamp(1.15rem,1.45vw,1.35rem); font-weight:600; line-height:1.15; margin:0 0 .35em; }
 .precio__meta{ font-size:var(--t-caption); color:var(--steel); margin:0 0 1.1rem; }
@@ -1238,3 +1238,6 @@ figure{ margin:0; }
 .precio--destacado .precio__mas{ color:#FF9A63; }
 .precios__pie{ font-size:var(--t-small); color:var(--ink-soft); margin:1.6rem 0 0; }
 .precios__pie a{ color:var(--ink); }
+
+.precios__foto{ margin:0 0 2.4rem; }
+.precios__foto img{ display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; max-height:420px; }
