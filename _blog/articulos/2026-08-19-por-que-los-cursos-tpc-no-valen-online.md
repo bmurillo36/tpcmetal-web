@@ -9,7 +9,7 @@ entradilla: Cada mes atendemos a alguien que ya pagó un curso por internet y se
 
 Los cursos para la Tarjeta Profesional de la Construcción solo son válidos si se hacen presencialmente. Hay dos excepciones: el curso de directivos de empresa de diez horas, que sí se puede cursar on-line porque no es formación de acceso a obra, y el Nivel Básico de sesenta horas, que tiene veinte horas presenciales y cuarenta on-line.
 
-Todo lo demás, el completo de veinte horas, la parte específica de seis, el reciclaje y el Nivel Básico, exige aula.
+Todo lo demás, el completo de veinte horas, la parte específica de seis, el reciclaje y el Nivel Básico, exige aula. Si su empresa es de la construcción y no del metal, tiene la norma del BOE curso por curso en [curso TPC de 20 horas: online o presencial](https://www.tpc20horas.es/curso-tpc-20-horas-online-o-presencial/).
 
 ## Por qué se puso así
 
