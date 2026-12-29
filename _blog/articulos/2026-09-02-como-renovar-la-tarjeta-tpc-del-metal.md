@@ -55,4 +55,4 @@ Cuando el expediente está completo y correcto, la tarjeta se entrega en un plaz
 
 ## Si lo que te falta es la formación
 
-Si nunca has tenido la tarjeta, o la obra te pide el reciclaje de 4 horas o el curso de 6 horas de tu oficio, en nuestras aulas de Móstoles hay convocatorias presenciales todas las semanas. Mira el [calendario de cursos](/#calendario), los [cursos TPC del metal en Madrid](/) o llámanos, y te decimos qué curso te corresponde según tu oficio del metal y lo que te pide la empresa.
+Si nunca has tenido la tarjeta, o la obra te pide el reciclaje de 4 horas o el curso de 6 horas de tu oficio, en nuestras aulas de Móstoles los impartimos de forma presencial. Mira las próximas fechas en el [calendario de cursos](/#calendario), los [cursos TPC del metal en Madrid](/) o llámanos, y te decimos qué curso te corresponde según tu oficio del metal y lo que te pide la empresa.

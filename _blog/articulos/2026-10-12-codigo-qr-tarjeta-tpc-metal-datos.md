@@ -31,7 +31,7 @@ Si alguna vez detectas que tus datos del expediente no son correctos, por ejempl
 
 ## Antes del QR está el curso
 
-El código QR solo tiene algo que mostrar si antes hay un expediente con formación registrada. Y esa formación empieza con el curso presencial de tu oficio del metal. Si todavía no lo has hecho, en nuestro centro de Móstoles hay convocatorias cada semana.
+El código QR solo tiene algo que mostrar si antes hay un expediente con formación registrada. Y esa formación empieza con el curso presencial de tu oficio del metal. Si todavía no lo has hecho, en nuestro centro de Móstoles lo impartimos: consulta las próximas fechas en el [calendario de cursos](/#calendario).
 
 Consulta el [calendario de cursos](/#calendario) o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, y te decimos qué itinerario te corresponde.
 

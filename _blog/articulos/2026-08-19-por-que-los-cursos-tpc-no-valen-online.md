@@ -36,7 +36,7 @@ Lo que sí puede hacer es aprovechar el tiempo. Si ya ha visto el temario, aunqu
 
 ## Y el de directivos, que sí es a distancia
 
-El de diez horas para responsables y directivos de empresa se cursa on-line y en nuestro calendario aparece con convocatorias muy frecuentes, normalmente en tandas de tres días. Está pensado para quien dirige, no para quien pisa el tajo, y por eso la normativa lo trata distinto.
+El de diez horas para responsables y directivos de empresa se cursa on-line; sus próximas fechas están en el [calendario de cursos](/#calendario). Está pensado para quien dirige, no para quien pisa el tajo, y por eso la normativa lo trata distinto.
 
 ## Dónde hacerlo presencial
 

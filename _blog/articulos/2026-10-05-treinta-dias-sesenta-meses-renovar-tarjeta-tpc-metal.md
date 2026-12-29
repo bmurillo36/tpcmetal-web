@@ -39,6 +39,6 @@ Con la vida laboral y el documento complementario, el resto de la renovación si
 
 ## Si lo que le falta es la formación, no los días
 
-Si todavía no ha hecho el curso inicial de su oficio del metal, o necesita ponerse al día con el reciclaje, en Móstoles tiene convocatorias presenciales toda la semana. Consulte el [calendario de cursos](/#calendario) o llámenos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
+Si todavía no ha hecho el curso inicial de su oficio del metal, o necesita ponerse al día con el reciclaje, en Móstoles los impartimos de forma presencial. Consulte las próximas fechas en el [calendario de cursos](/#calendario) o llámenos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
 
 > Fuente: «Pasos a seguir para la renovación de la TPC» e «Información general» de la Tarjeta Profesional de la Construcción, Fundación Laboral de la Construcción, febrero de 2026.

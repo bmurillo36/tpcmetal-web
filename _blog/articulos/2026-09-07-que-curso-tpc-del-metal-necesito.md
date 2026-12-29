@@ -25,7 +25,7 @@ Si no está seguro de haber hecho la parte común, dígalo al llamar. Es preferi
 
 ## Reciclaje de 4 horas, 70 €
 
-El reciclaje son cuatro horas para mantener al día la formación de quien ya cursó su itinerario. En nuestro centro se imparte aprovechando el curso específico de seis horas de esa misma especialidad, así que a efectos prácticos el alumno se matricula en el de seis y sale con el reciclaje convalidado. Cuesta lo mismo, hay convocatorias todas las semanas y se resuelve en una sola jornada, así que en la práctica sale ganando.
+El reciclaje son cuatro horas para mantener al día la formación de quien ya cursó su itinerario. En nuestro centro se imparte aprovechando el curso específico de seis horas de esa misma especialidad, así que a efectos prácticos el alumno se matricula en el de seis y sale con el reciclaje convalidado. Cuesta lo mismo y se resuelve en una sola jornada, así que en la práctica sale ganando. Las próximas fechas están en el [calendario de cursos](/#calendario).
 
 ## Nivel Básico de 60 horas, 180 €
 

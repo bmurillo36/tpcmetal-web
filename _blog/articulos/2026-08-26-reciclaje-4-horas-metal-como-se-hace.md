@@ -26,7 +26,7 @@ Lo avisamos siempre por adelantado, porque si no la sorpresa llega al ver el nom
 Y hay tres razones prácticas por las que al alumno le conviene:
 
 - **Cuesta lo mismo.** Los dos cursos valen 70 €, así que no paga de más por las dos horas extra.
-- **Es más rápido de conseguir.** El específico de seis horas lo tenemos todas las semanas en el calendario, y el reciclaje suelto habría que esperar a que saliera grupo.
+- **Es más rápido de conseguir.** El específico de seis horas se reserva en las fechas que publicamos en el calendario, y el reciclaje suelto habría que esperar a que saliera grupo.
 - **Se resuelve en una sola jornada.** Entra por la mañana o por la tarde y sale con el título el mismo día.
 
 Si su empresa necesita que en el certificado aparezca literalmente la palabra reciclaje, dígalo antes de matricularse y lo miramos. Es preferible aclararlo el día de la reserva que el día de la entrega.
@@ -48,6 +48,6 @@ Solo el DNI o el NIE. El material lo pone el centro, no hace falta que compre na
 
 Son **70 €**, el mismo precio para todas las especialidades.
 
-El específico de seis horas sale todas las semanas en el calendario de Móstoles y es un curso de una sola jornada. Puede consultar las convocatorias abiertas en el [calendario de cursos](/#calendario) y reservar plaza en el 630 29 25 16 o el 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
+El específico de seis horas es un curso de una sola jornada en nuestro centro de Móstoles. Puede consultar las próximas fechas en el [calendario de cursos](/#calendario) y reservar plaza en el 630 29 25 16 o el 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
 
 Si su especialidad no aparece con fecha esta semana, llame igualmente. Impartimos más oficios de los que en un momento dado tienen convocatoria publicada, y los grupos se abren según la demanda.

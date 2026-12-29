@@ -31,6 +31,6 @@ La recomendación más práctica que damos en el centro es simple: cada vez que 
 
 ## Si necesitas poner al día la formación mientras renuevas
 
-Si al revisar tu situación te das cuenta de que además de la tarjeta te falta poner al día algún reciclaje de tu oficio, en Móstoles tenemos convocatorias presenciales cada semana. Consulta el [calendario de cursos](/#calendario) o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
+Si al revisar tu situación te das cuenta de que además de la tarjeta te falta poner al día algún reciclaje de tu oficio, en Móstoles lo impartimos de forma presencial. Consulta las próximas fechas en el [calendario de cursos](/#calendario) o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
 
 > Fuente: «Información general» de la Tarjeta Profesional de la Construcción y «Pasos a seguir para la renovación de la TPC», Fundación Laboral de la Construcción, febrero de 2026.

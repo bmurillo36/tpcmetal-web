@@ -39,6 +39,6 @@ El expediente se presenta con el impreso de solicitud, una fotografía, la fotoc
 
 ## Empezar por la formación correcta
 
-Si está en un ciclo de FP del metal y se acerca el periodo de prácticas, lo primero es resolver la formación en prevención antes de pisar la empresa. En Móstoles impartimos la parte específica de seis horas de cada oficio del metal y el itinerario completo de veinte, con convocatorias toda la semana. Consulte el [índice de cursos](/#cursos) o llame al 630 29 25 16, y le decimos qué curso encaja con su especialidad antes de empezar las prácticas.
+Si está en un ciclo de FP del metal y se acerca el periodo de prácticas, lo primero es resolver la formación en prevención antes de pisar la empresa. En Móstoles impartimos la parte específica de seis horas de cada oficio del metal y el itinerario completo de veinte. Consulte las próximas fechas en el [calendario de cursos](/#calendario) o llame al 630 29 25 16, y le decimos qué curso encaja con su especialidad antes de empezar las prácticas.
 
 > Fuente: «Información general» de la Tarjeta Profesional de la Construcción, Fundación Laboral de la Construcción, febrero de 2026.

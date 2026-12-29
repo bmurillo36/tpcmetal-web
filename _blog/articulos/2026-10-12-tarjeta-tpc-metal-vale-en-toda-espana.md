@@ -27,6 +27,6 @@ En el metal esto se da con frecuencia porque muchas empresas trabajan por proyec
 
 ## Dónde empieza todo esto
 
-Para que exista expediente que tramitar, hace falta primero el curso. Si todavía no tienes la formación inicial de tu oficio del metal, en Móstoles impartimos las especialidades del metal con convocatorias presenciales cada semana. Consulta el [calendario de cursos](/#calendario) o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, y luego, con el título en la mano, tramitas donde corresponda según tu domicilio.
+Para que exista expediente que tramitar, hace falta primero el curso. Si todavía no tienes la formación inicial de tu oficio del metal, en Móstoles impartimos las especialidades del metal de forma presencial. Consulta las próximas fechas en el [calendario de cursos](/#calendario) o llámanos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, y luego, con el título en la mano, tramitas donde corresponda según tu domicilio.
 
 > Fuente: «Información general» de la Tarjeta Profesional de la Construcción y formulario oficial de solicitud, Fundación Laboral de la Construcción, febrero de 2026.

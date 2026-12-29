@@ -31,6 +31,6 @@ Para la empresa usuaria del metal, esto también simplifica la gestión: no tien
 
 ## Si el curso todavía no lo tienes hecho
 
-Si te va a ceder una ETT a una empresa del metal y todavía no tienes la formación en prevención, el paso previo es el mismo que para cualquier trabajador: hacer el curso que corresponda a tu oficio antes de tramitar la tarjeta. En nuestro centro de Móstoles impartimos las cinco especialidades del metal de forma presencial, con convocatorias durante toda la semana. Consulta el [índice de cursos](/#cursos) o llama al 91 617 04 23 y te decimos cuál necesitas según el puesto que vayas a ocupar.
+Si te va a ceder una ETT a una empresa del metal y todavía no tienes la formación en prevención, el paso previo es el mismo que para cualquier trabajador: hacer el curso que corresponda a tu oficio antes de tramitar la tarjeta. En nuestro centro de Móstoles impartimos las cinco especialidades del metal de forma presencial. Consulta las próximas fechas en el [calendario de cursos](/#calendario) o llama al 91 617 04 23 y te decimos cuál necesitas según el puesto que vayas a ocupar.
 
 > Fuente: «Información general» de la Tarjeta Profesional de la Construcción, Fundación Laboral de la Construcción, febrero de 2026.

@@ -1,5 +1,5 @@
 titulo: Cómo es por dentro una semana de cursos TPC en Móstoles
-descripcion: Cómo se organizan los grupos, los turnos y los oficios en las convocatorias semanales del curso TPC del metal en nuestro centro de Móstoles, oficio a oficio.
+descripcion: Cómo se organizan los grupos, los turnos y los oficios en las convocatorias del curso TPC del metal en nuestro centro de Móstoles, oficio a oficio.
 fecha: 2026-09-28
 slug: como-es-una-semana-de-cursos-tpc-mostoles
 categoria: Cursos
@@ -13,7 +13,7 @@ Esto tiene una consecuencia práctica: dos personas que llaman el mismo día pid
 
 ## Por qué no todos los oficios tienen el mismo hueco
 
-Las cinco especialidades del metal que impartimos (instalaciones, reparaciones y montajes; soldadura; operadores de aparatos elevadores; fontanería y climatización; y electricidad de alta y baja tensión) no piden plaza al mismo ritmo. Soldadura y montaje de estructuras son los que más grupo llenan casi todas las semanas. Electricidad y fontanería tienen convocatoria estable, pero a veces hace falta juntar solicitudes de varios días para abrir grupo completo.
+Las cinco especialidades del metal que impartimos (instalaciones, reparaciones y montajes; soldadura; operadores de aparatos elevadores; fontanería y climatización; y electricidad de alta y baja tensión) no piden plaza al mismo ritmo. Cada una abre grupo cuando hay solicitudes suficientes, y a veces hace falta juntar solicitudes de varios días para abrir grupo completo.
 
 Por eso el calendario que se publica en la web muestra lo que ya tiene fecha cerrada, y por teléfono podemos adelantar fechas que todavía se están completando. Si tu oficio no aparece con hueco esta semana, no significa que no se imparta: lo hemos explicado con más calma en otro artículo del blog.
 
@@ -31,4 +31,4 @@ En un curso de una sola jornada, como el reciclaje de 4 horas o el específico d
 
 Presencialidad, evaluación y entrega de título con las mismas condiciones, sea la primera semana del año o la última. Lo único que varía es qué oficio tiene grupo abierto esa semana concreta, y eso es precisamente lo que resolvemos por teléfono antes de que vengas.
 
-Si quieres saber qué convocatoria hay abierta para tu oficio esta semana, consulta el [calendario de cursos](/#calendario) o llama al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.
+Si quieres saber qué convocatoria hay abierta para tu oficio, consulta las próximas fechas en el [calendario de cursos](/#calendario) o llama al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00.

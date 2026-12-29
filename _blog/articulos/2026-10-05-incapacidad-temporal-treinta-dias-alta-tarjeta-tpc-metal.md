@@ -39,6 +39,6 @@ Imagine un instalador de climatización que estuvo dado de alta veinte días en 
 
 ## Lo que sí hace falta antes de llegar aquí
 
-Nada de esto sirve sin el curso. Si todavía no tiene la formación inicial en prevención de su oficio del metal, en Móstoles impartimos las cinco especialidades y el itinerario completo de veinte horas, con convocatorias presenciales toda la semana. Consulte el [índice de cursos](/#cursos) o llámenos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, y le decimos qué curso necesita según su situación.
+Nada de esto sirve sin el curso. Si todavía no tiene la formación inicial en prevención de su oficio del metal, en Móstoles impartimos las cinco especialidades y el itinerario completo de veinte horas de forma presencial. Consulte las próximas fechas en el [calendario de cursos](/#calendario) o llámenos al 630 29 25 16 o al 91 617 04 23, de lunes a jueves de 8:00 a 18:00 y los viernes de 8:00 a 15:00, y le decimos qué curso necesita según su situación.
 
 > Fuente: «Información general» de la Tarjeta Profesional de la Construcción, Fundación Laboral de la Construcción, febrero de 2026.

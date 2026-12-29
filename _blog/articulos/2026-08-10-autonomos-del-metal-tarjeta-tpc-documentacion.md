@@ -45,7 +45,7 @@ El autónomo titular de la tarjeta tiene derecho a acceder a los datos de su exp
 
 ## Lo que sí depende de nosotros
 
-Nosotros no gestionamos ese trámite ni cobramos esa tasa. Lo que sí hacemos es la parte que le corresponde al centro: el curso presencial, con convocatorias durante toda la semana, y el título con el que después usted mismo lleva su expediente al punto de tramitación.
+Nosotros no gestionamos ese trámite ni cobramos esa tasa. Lo que sí hacemos es la parte que le corresponde al centro: el curso presencial, en las fechas que publicamos en el [calendario de cursos](/#calendario), y el título con el que después usted mismo lleva su expediente al punto de tramitación.
 
 Si es autónomo del metal y no sabe qué curso necesita porque nunca hizo formación de prevención, empiece por el [curso completo de veinte horas](/#curso-20h). Y si ya lo hizo hace tiempo y solo necesita poner al día su oficio, la [parte específica de seis horas](/#curso-6h) puede bastarle. Llámenos al 630 29 25 16 o al 91 617 04 23 y se lo confirmamos.
 
